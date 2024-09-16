@@ -1,0 +1,7 @@
+# Regenerated from code -- never tracked
+data/
+figures/
+outputs/
+__pycache__/
+*.pyc
+.env
