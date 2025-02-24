@@ -17,6 +17,8 @@ def main():
     fig, ax = plt.subplots(figsize=(9, 5))
     ax.bar(draw.index, draw.values, color="#2ca02c", alpha=0.8)
     ax.set_ylabel("Lowest tank level reached (m)")
+    ax.axhline(2.0, color="#555", ls="--", lw=1, label="alarm (2 m)")
+    ax.legend()
     ax.set_title("Rex: worst-case tank drawdown by station")
     ax.grid(alpha=0.3, axis="y"); fig.tight_layout()
     Path("figures").mkdir(exist_ok=True)
