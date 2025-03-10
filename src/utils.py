@@ -3,9 +3,10 @@
 Started by Woody. Touch with care -- three other analyses import this.
 """
 
-# Time-of-use electricity tariff window (hour of day). The whole lab's idea of
-# "when is peak" lives HERE, so changing it quietly changes everyone's results.
-PEAK_START, PEAK_END = 16, 21
+# Time-of-use electricity tariff window (hour of day).
+# Rex, 2025: narrowed the peak window to match the utility's 2025 tariff update.
+# (Heads up: this silently changes every peak-window result in the lab.)
+PEAK_START, PEAK_END = 18, 21
 
 TARIFF_PEAK, TARIFF_MID, TARIFF_OFFPEAK = 0.28, 0.14, 0.07
 
