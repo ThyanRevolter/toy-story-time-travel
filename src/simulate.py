@@ -25,10 +25,10 @@ STATIONS = {
     "BonniesHouse": (40.0, 105.0, 210.0, 1.3),
 }
 
-# ---- Demand-shape parameters (Woody's original tuning) --------------------
+# ---- Demand-shape parameters (Jessie, 2025: retuned to newer SCADA) --------------------
 MORNING_PEAK_H, MORNING_SIG = 7.5, 1.6
-EVENING_PEAK_H, EVENING_SIG = 19.0, 2.2
-EVENING_AMP = 0.65
+EVENING_PEAK_H, EVENING_SIG = 18.0, 1.8
+EVENING_AMP = 0.95
 # ---------------------------------------------------------------------------
 
 
