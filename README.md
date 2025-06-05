@@ -1,17 +1,18 @@
 # Tri-County Water Lab
 
-Woody's shared water-distribution analysis code for the Tri-County pump fleet.
+Shared water-distribution analysis code, passed down from Woody to Buzz, Jessie,
+and Rex -- and now to you (Andy).
 
-Code lives in `src/`. Data and figures are regenerated from the simulator --
-see `.gitignore`. Don't commit outputs; commit the code that makes them.
+Each student worked on their **own branch**:
 
-## Buzz's flexibility study
+| Branch | Who | Study |
+|--------|-----|-------|
+| `buzz/flexibility` | Buzz Lightyear | energy flexibility |
+| `jessie/leaks` | Jessie | leak detection |
+| `rex/resilience` | Rex | tank resilience |
 
-Run the shared simulator, then Buzz's analysis:
+**Read `MISSION.md` first.** Your best friend Buzz has a talk in 20 minutes and
+has gone unreachable; you have to recreate his figure from the git history.
 
-```bash
-python src/simulate.py
-python src/buzz_flexibility.py
-```
-
-Talk figure lands in `figures/buzz_flexibility.png`.
+Code lives in `src/`. Data and figures are regenerated (see `.gitignore`) --
+they were never committed, which is exactly why this is a mission.
