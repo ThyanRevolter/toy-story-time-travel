@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np, pandas as pd
 from utils import tariff_for_hour
 
-SEED = 1995                     # Toy Story (1995). Same seed => same data.
+SEED = 2026                     # Toy Story (1995). Same seed => same data.
 N_DAYS = 14
 START = date(2024, 10, 1)
 STEP_MIN = 15
